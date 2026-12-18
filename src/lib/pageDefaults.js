@@ -1,0 +1,143 @@
+// src/lib/pageDefaults.js
+// All editable wording, lists, fees and photos for every page.
+// Used as starting defaults by both the public pages (usePage) and /admin/pages (PageEditor).
+const img = (id, w = 1400) => `https://images.unsplash.com/${id}?q=80&w=${w}&auto=format&fit=crop`;
+
+export const pageDefaults = {
+  home: {
+    badge: 'Admissions are open',
+    words: 'music, sport, art, science, leadership, voice',
+    heroText: 'At Mother Mary Primary School we find each child’s God-given talent early and grow it alongside strong values, modern teaching and the UNEB curriculum, in a day and boarding school in Wakiso.',
+    heroBadgeTitle: 'Day and boarding',
+    heroBadgeSub: 'Mixed school, Wakiso',
+    heroHighlights: 'Qualified teachers\nUNEB curriculum\nDay and boarding',
+    heroMainPhoto: img('photo-1509062522246-3755977927d7'),
+    heroSmallPhoto: img('photo-1577896851231-70ef18881754', 800),
+    welcomeTitle: 'Mother Mary Primary School: a nurturing school in Buloba where learning feels like home.',
+    welcomeP1: 'Mother Mary Primary School is a mixed day and boarding school off Mityana Road, Wakiso. What sets us apart is our motto in action: we look for each child’s God-given talent early and build their character alongside their grades.',
+    welcomeP2: 'Our qualified teachers use modern methods, our boarding section is a safe home away from home, and lively co-curricular activities give every pupil room to shine. We teach the Ugandan national curriculum (UNEB).',
+    bandQuote: 'At Mother Mary Primary School, every child is uniquely gifted.',
+    bandPhoto: img('photo-1427504494785-3a9ca7044f45', 2070),
+    pillarsHeading: 'What makes Mother Mary Primary School different',
+    pillars: [
+      { title: 'Strong morals', text: 'Respect, honesty and discipline are part of everyday school life, so children grow into good people as well as good pupils.' },
+      { title: 'Academic excellence', text: 'Qualified teachers use modern methods that make learning enjoyable, while following the UNEB curriculum.' },
+      { title: 'Talent discovery', text: 'Our motto is a promise. We look for each child’s God-given abilities and nurture them through co-curricular activities.' },
+    ],
+    directorHeading: 'A message from the director',
+    directorQuote: 'Our motto, ‘Talent Identification A Treasure’, drives our commitment to discovering and nurturing the God-given abilities in every learner. We invite you to join our family.',
+    directorPhoto: img('photo-1506794778202-cad84cf45f1d', 1000),
+    spacesHeading: 'Learning spaces at Mother Mary Primary School',
+    spaces: [
+      { title: 'Boarding section', text: 'A safe, caring home away from home, so boarders feel settled, looked after and ready to learn.', photo: img('photo-1523050854058-8df90110c9f1', 1200) },
+      { title: 'Day section', text: 'A lively daily learning experience for pupils who live nearby, with the same values and curriculum as our boarders.', photo: img('photo-1503676260728-1c00da094a0b', 1200) },
+    ],
+    ctaTitle: 'Give your child a bright start at Mother Mary Primary School',
+    ctaText: 'Admissions are open at Mother Mary Primary School. Apply online or call the Director.',
+  },
+
+  about: {
+    heroText: 'A day and boarding school in Buloba Kapeeka, Wakiso, where we find each child’s God-given talent early and grow it with strong values, modern teaching and the UNEB curriculum.',
+    sectionsText: 'Day and boarding, mixed school',
+    levelsText: 'Daycare, kindergarten and primary',
+    welcomePhoto: img('photo-1577896851231-70ef18881754'),
+    welcomeTitle: 'Welcome to Mother Mary Primary School',
+    welcomeP1: 'Thank you for taking the time to get to know us. Mother Mary Primary School is a mixed day and boarding school with daycare, kindergarten and primary sections.',
+    welcomeP2: 'Every family that joins us becomes part of the Mother Mary family. Here, children are safe, valued and inspired to learn, and we work with parents to help each child discover what they are good at.',
+    welcomeStory: '',
+    mission: 'To give every child a safe, caring and disciplined place to learn, where qualified teachers use modern methods to discover and nurture their God-given abilities and prepare them for life.',
+    vision: 'To be a leading school where every learner’s talent is identified, treasured and developed, and where children grow into confident, responsible and respectful citizens.',
+    mottoText: 'We believe every child is uniquely gifted. Finding that gift early, and nurturing it through classroom learning and co-curricular activities, is at the heart of everything we do at Mother Mary Primary School.',
+    values: [
+      { title: 'Respect', text: 'We treat every person with courtesy and kindness.' },
+      { title: 'Honesty', text: 'We teach children to tell the truth and own their actions.' },
+      { title: 'Discipline', text: 'Clear, fair routines help children feel secure and focused.' },
+      { title: 'Excellence', text: 'We aim for our best in the classroom and beyond.' },
+      { title: 'Care', text: 'Every child is safe, known and valued.' },
+      { title: 'Talent', text: 'We celebrate and develop each child’s unique gifts.' },
+    ],
+    leaders: [
+      { role: 'Director', name: '', photo: '', message: 'We believe every child is uniquely gifted. Our motto, “Talent Identification A Treasure”, drives our commitment to discovering and nurturing the God-given abilities in every learner. We invite you to join our family.' },
+      { role: 'Head Teacher', name: 'Head Teacher’s name', photo: '', message: 'Welcome to Mother Mary Primary School. Our teachers work hard every day so that each child feels safe, challenged and encouraged. We work closely with parents, because children do best when home and school pull together. Please come and see us for yourself.' },
+    ],
+    teachers: [
+      { key: 'kg', tab: 'Kindergarten', photo: img('photo-1588075592405-d3d4f0846961', 1600), what: 'Our kindergarten teachers welcome our youngest learners and guide their first steps in reading, writing, numbers and getting along with others.', how: 'Through play, songs, stories and hands-on activities in friendly groups, with plenty of patience and encouragement.', why: 'The early years shape a child’s love of learning. A happy, secure start gives children the confidence to thrive in primary school.' },
+      { key: 'class', tab: 'Classroom', photo: img('photo-1641683521844-700c456379bd', 1600), what: 'Our classroom teachers teach the UNEB curriculum across all subjects and keep track of each pupil’s progress.', how: 'With clear lessons, modern teaching methods, regular assessment and feedback, and extra help for pupils who need it.', why: 'So every child masters the basics, achieves their best and is well prepared for the next level.' },
+      { key: 'co', tab: 'Co-curricular', photo: img('photo-1763639700456-e243b444c974', 1600), what: 'Our co-curricular teachers lead activities beyond the classroom, such as sports, music and creative arts.', how: 'By giving every child the chance to try things, watching for what they enjoy and do well, and coaching them to improve.', why: 'Because talent shows up in many places, not only in exams. These activities live out our motto and build teamwork, confidence and character.' },
+    ],
+    ctaTitle: 'Come and see Mother Mary Primary School',
+    ctaText: 'Meet our teachers, see our classrooms and find out why families choose us.',
+  },
+
+  admissions: {
+    heroText: 'Nursery and primary places for day and boarding pupils. Everything you need is on this page: how to apply, what to bring, what it costs and how to reach us.',
+    steps: [
+      { title: 'Enquire', text: 'Call, WhatsApp or visit the school to ask about places and see our campus.' },
+      { title: 'Apply', text: 'Fill in the application form below, or collect one at the school office.' },
+      { title: 'Submit documents', text: 'Bring the documents listed in the checklist so we can complete your file.' },
+      { title: 'Meet our teachers', text: 'Your child meets our teachers for a short, friendly conversation.' },
+      { title: 'Join the family', text: 'Receive your confirmation, pay the fees and get ready for the first day.' },
+    ],
+    nurseryTitle: 'Nursery',
+    nurseryRequirements: 'Completed application form\nCopy of the child’s birth certificate\nChild’s immunisation or health card\nTwo recent passport-size photos of the child\nCopy of the parent or guardian’s ID',
+    primaryTitle: 'Primary',
+    primaryRequirements: 'Completed application form\nCopy of the child’s birth certificate\nLatest report card or transfer letter from the previous school\nChild’s immunisation or health card\nTwo recent passport-size photos of the child\nCopy of the parent or guardian’s ID',
+    dayFees: [
+      { label: 'Nursery (Baby, Middle and Top class)', amount: '' },
+      { label: 'Lower primary (P1 to P3)', amount: '' },
+      { label: 'Upper primary (P4 to P7)', amount: '' },
+    ],
+    boardingFees: [
+      { label: 'Nursery (Baby, Middle and Top class)', amount: '' },
+      { label: 'Lower primary (P1 to P3)', amount: '' },
+      { label: 'Upper primary (P4 to P7)', amount: '' },
+    ],
+    feeNote: 'Fees are confirmed by the admissions office. Ask us what each fee covers.',
+    nurseryClasses: 'Baby class, Middle class, Top class',
+    primaryClasses: 'P1, P2, P3, P4, P5, P6, P7',
+  },
+
+  studentLife: {
+    heroText: 'School is more than lessons. Here, children run, create, perform, lead and serve, so every talent has a place to shine.',
+    heroTag1: 'Sports and games',
+    heroTag2: 'Dance and drama',
+    features: [
+      { id: 'sports', title: 'Sports and games', text: 'Running, ball games and team play give our pupils energy, friendship and a healthy habit of staying active. They learn to win with humility, lose with grace and cheer for one another.', tags: 'Teamwork, Fitness, Fair play', photo1: img('photo-1763639700456-e243b444c974', 1600), photo2: img('photo-1588075592446-265fd1e6e76f', 1600) },
+      { id: 'meals', title: 'Food and meals', text: 'Healthy meals and fresh fruit keep children focused and full of energy through the school day, and our boarders are well fed and looked after.', tags: 'Fresh fruit, Lunch, Balanced meals', photo1: img('photo-1503676260728-1c00da094a0b', 1600), photo2: img('photo-1588072432836-e10032774350', 1600) },
+      { id: 'arts', title: 'Creative arts', text: 'Drawing, painting and crafts let children express themselves and discover what they love to make. We celebrate every child’s creations, big or small.', tags: 'Drawing, Painting, Crafts', photo1: img('photo-1771765812031-22653b4c70a6', 1600), photo2: img('photo-1629652487043-fb2825838f8c', 1600) },
+    ],
+    cards: [
+      { id: 'leadership', title: 'Leadership', text: 'Pupils take on projects and responsibilities so they learn to plan, lead and serve.', tags: 'Projects, Confidence', photo: img('photo-1581726690015-c9861fa5057f', 1000) },
+      { id: 'clubs', title: 'Clubs', text: 'Clubs bring together children who share an interest and let them learn from each other.', tags: 'Reading, Music, Science', photo: img('photo-1588075592405-d3d4f0846961', 1000) },
+      { id: 'dance', title: 'Dance and drama', text: 'Through song, dance and drama, children build confidence on stage and share our culture and stories.', tags: 'Performance, Culture', photo: img('photo-1577896851231-70ef18881754', 1000) },
+      { id: 'community', title: 'Community service', text: 'Talent is a gift to share. Pupils join projects that care for people and the environment around the school.', tags: 'Kindness, Service', photo: img('photo-1509062522246-3755977927d7', 1000) },
+    ],
+    uniformOfficialText: 'Our official school uniform is worn every school day. It builds belonging, equality and pride in Mother Mary Primary School.',
+    uniformOfficialPhoto1: img('photo-1588072432836-e10032774350', 1200),
+    uniformOfficialPhoto2: img('photo-1771765767087-ce71e4a7916a', 1200),
+    uniformBoysText: 'Comfortable, hard-wearing sportswear for boys, worn for physical education, games and sports days.',
+    uniformBoysPhoto1: img('photo-1763639700456-e243b444c974', 1200),
+    uniformBoysPhoto2: img('photo-1581726707445-75cbe4efc586', 1200),
+    uniformGirlsText: 'Comfortable, hard-wearing sportswear for girls, worn for physical education, games and sports days.',
+    uniformGirlsPhoto1: img('photo-1588075592446-265fd1e6e76f', 1200),
+    uniformGirlsPhoto2: img('photo-1771765812031-22653b4c70a6', 1200),
+    ctaTitle: 'Come and see student life for yourself',
+    ctaText: 'Visit Mother Mary Primary School, meet our teachers and watch our pupils in action.',
+  },
+
+  contact: {
+    heroText: 'Questions about admissions, fees or a school visit? Call, message or drop in. We would love to hear from you.',
+    topics: 'Admissions, Fees, Book a visit, General question',
+    landmarks: '',
+    faqs: [
+      { q: 'Where is the school?', a: 'Mother Mary Primary School is in Buloba Kapeeka, Wakiso, off Mityana Road. Use the map on this page for directions.' },
+      { q: 'Is it a day or a boarding school?', a: 'Both. We are a mixed day and boarding school with daycare, kindergarten and primary sections.' },
+      { q: 'Which curriculum do you follow?', a: 'We follow the Uganda National Curriculum (UNEB), with lively co-curricular activities alongside it.' },
+      { q: 'How do I apply?', a: 'Everything you need is on our Admissions page: the steps, what to bring, the fees and an online form.' },
+      { q: 'Can I visit the school?', a: 'Yes, please. Call or WhatsApp us to arrange a visit, or choose “Book a visit” in the message form.' },
+      { q: 'How can I get school news?', a: 'Join our WhatsApp updates, and see the latest on our News and events page.' },
+    ],
+    ctaTitle: 'We would love to meet your family',
+    ctaText: 'Come and see Mother Mary Primary School, or start your application today.',
+  },
+};
